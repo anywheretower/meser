@@ -152,7 +152,7 @@ export default function GarantiaPage() {
               {
                 step: "1",
                 title: "Contáctanos",
-                text: "Llámanos o escríbenos por WhatsApp al +569 8235 1110. Cuéntanos qué pasó.",
+                text: "Llámanos o escríbenos por WhatsApp al +569 4081 7878. Cuéntanos qué pasó.",
               },
               {
                 step: "2",

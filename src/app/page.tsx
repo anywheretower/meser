@@ -54,7 +54,7 @@ export default function Home() {
 
             <div className="mt-10 flex flex-col sm:flex-row gap-4 animate-fade-in-up stagger-4 whitespace-nowrap">
               <WhatsAppLink
-                href="https://wa.me/56982351110?text=Hola%2C%20quiero%20cotizar%20un%20aire%20acondicionado"
+                href="https://wa.me/56940817878?text=Hola%2C%20quiero%20cotizar%20un%20aire%20acondicionado"
                 location="hero-home"
                 className="group inline-flex items-center justify-center rounded-full bg-[#25D366] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#1ebe57] transition-all shadow-lg shadow-green-500/20"
               >

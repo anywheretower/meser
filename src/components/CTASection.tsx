@@ -54,11 +54,11 @@ export default function CTASection({
           </Link>
           {whatsapp && (
             <WhatsAppLink
-              href="https://wa.me/56982351110?text=Hola%2C%20quiero%20cotizar"
+              href="https://wa.me/56940817878?text=Hola%2C%20quiero%20cotizar"
               location="cta_section"
               className="text-sm font-medium text-steel-light/90 hover:text-cyan transition-colors"
             >
-              Prefiero WhatsApp &rarr; +569 8235 1110
+              Prefiero WhatsApp &rarr; +569 4081 7878
             </WhatsAppLink>
           )}
         </div>

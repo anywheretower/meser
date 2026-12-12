@@ -76,7 +76,7 @@ export function QuickCapture() {
     return (
       <p className="text-sm text-red-400 font-medium">
         Error al enviar. Intenta de nuevo o escríbenos al{" "}
-        <a href="https://wa.me/56982351110" target="_blank" rel="noopener noreferrer" className="underline text-cyan">+569 8235 1110</a>.
+        <a href="https://wa.me/56940817878" target="_blank" rel="noopener noreferrer" className="underline text-cyan">+569 4081 7878</a>.
       </p>
     );
   }
@@ -220,13 +220,13 @@ export default function CotizarForm() {
         <p className="mt-4 text-sm text-steel-dark">
           Si prefieres hablar ahora:{" "}
           <a
-            href="https://wa.me/56982351110"
+            href="https://wa.me/56940817878"
             target="_blank"
             rel="noopener noreferrer"
             className="font-semibold text-cyan hover:text-cyan-dark"
             onClick={() => trackWhatsAppClick("cotizar_exito")}
           >
-            +569 8235 1110
+            +569 4081 7878
           </a>
         </p>
       </div>
@@ -493,7 +493,7 @@ export default function CotizarForm() {
         {error && (
           <div role="alert" className="mt-4 rounded-xl bg-red-50 border border-red-200 px-4 py-3 text-sm text-red-700">
             Error al enviar. Intenta de nuevo o contáctanos por{" "}
-            <a href="https://wa.me/56982351110" target="_blank" rel="noopener noreferrer" className="font-semibold underline" onClick={() => trackWhatsAppClick("cotizar_error")}>
+            <a href="https://wa.me/56940817878" target="_blank" rel="noopener noreferrer" className="font-semibold underline" onClick={() => trackWhatsAppClick("cotizar_error")}>
               WhatsApp
             </a>.
           </div>

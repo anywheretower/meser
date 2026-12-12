@@ -67,7 +67,7 @@ export default function NotFound() {
                 Volver al inicio
               </Link>
               <WhatsAppLink
-                href="https://wa.me/56982351110?text=Hola%2C%20estaba%20buscando%20algo%20en%20su%20sitio%20y%20no%20lo%20encuentro"
+                href="https://wa.me/56940817878?text=Hola%2C%20estaba%20buscando%20algo%20en%20su%20sitio%20y%20no%20lo%20encuentro"
                 location="not-found"
                 className="inline-flex items-center justify-center gap-2 rounded-full bg-[#25D366] px-6 py-3 text-sm font-semibold text-white hover:bg-[#1ebe57] transition-colors"
               >

@@ -105,7 +105,7 @@ export default function TermosPage() {
                 Ver termos y precios &darr;
               </a>
               <WhatsAppLink
-                href="https://wa.me/56982351110?text=Hola%2C%20me%20interesa%20un%20termo%20el%C3%A9ctrico%2080%20litros.%20%C2%BFCu%C3%A1nto%20sale%20con%20instalaci%C3%B3n%3F"
+                href="https://wa.me/56940817878?text=Hola%2C%20me%20interesa%20un%20termo%20el%C3%A9ctrico%2080%20litros.%20%C2%BFCu%C3%A1nto%20sale%20con%20instalaci%C3%B3n%3F"
                 location="termos_hero"
                 className="inline-flex items-center gap-2 rounded-full bg-[#25D366] hover:bg-[#1ebe57] px-6 py-3 text-sm font-semibold text-white transition-colors"
               >
@@ -231,7 +231,7 @@ export default function TermosPage() {
                 <div className="mt-auto pt-6 flex flex-col gap-2">
                   <AddToCartButton productId={producto.id} price={producto.price} todoIncluidoPrice={producto.todoIncluidoPrice} />
                   <WhatsAppLink
-                    href={`https://wa.me/56982351110?text=${encodeURIComponent(`Hola, me interesa el ${producto.name}. ¿Podrían darme más información?`)}`}
+                    href={`https://wa.me/56940817878?text=${encodeURIComponent(`Hola, me interesa el ${producto.name}. ¿Podrían darme más información?`)}`}
                     location={`termos_${producto.id}`}
                     className="flex items-center justify-center gap-2 w-full rounded-full bg-[#25D366] hover:bg-[#1ebe57] px-4 py-3 text-sm font-semibold text-white transition-colors min-h-[48px]"
                   >
@@ -365,7 +365,7 @@ export default function TermosPage() {
             Cuéntanos cuántas personas viven en tu hogar y te recomendamos el termo ideal. Respuesta en menos de 2 minutos.
           </p>
           <WhatsAppLink
-            href="https://wa.me/56982351110?text=Hola%2C%20necesito%20ayuda%20para%20elegir%20un%20termo%20el%C3%A9ctrico.%20Somos%20___%20personas."
+            href="https://wa.me/56940817878?text=Hola%2C%20necesito%20ayuda%20para%20elegir%20un%20termo%20el%C3%A9ctrico.%20Somos%20___%20personas."
             location="termos_contextual"
             className="mt-5 inline-flex items-center gap-2 rounded-full bg-[#25D366] px-8 py-3.5 text-sm font-semibold text-white hover:bg-[#1ebe57] transition-colors shadow-md shadow-green-500/15"
           >

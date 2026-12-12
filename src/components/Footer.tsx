@@ -48,14 +48,14 @@ export default function Footer() {
             {/* Contact info */}
             <div className="mt-4 space-y-2">
               <PhoneLink
-                href="tel:+56982351110"
+                href="tel:+56940817878"
                 location="footer"
                 className="flex items-center gap-2 text-sm text-steel-light hover:text-cyan transition-colors"
               >
                 <svg className="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
                 </svg>
-                +569 8235 1110
+                +569 4081 7878
               </PhoneLink>
               <a
                 href="mailto:contacto@meser.cl"
@@ -89,7 +89,7 @@ export default function Footer() {
                 </svg>
               </a>
               <WhatsAppLink
-                href="https://wa.me/56982351110?text=Hola%2C%20quiero%20cotizar"
+                href="https://wa.me/56940817878?text=Hola%2C%20quiero%20cotizar"
                 location="footer"
                 className="text-steel-light hover:text-cyan transition-colors"
                 aria-label="WhatsApp"

@@ -45,7 +45,7 @@ export default function ClimatizacionIntegralPage() {
                 Agenda tu asesoría gratuita
               </Link>
               <WhatsAppLink
-                href="https://wa.me/56982351110"
+                href="https://wa.me/56940817878"
                 location="climatizacion_integral_hero"
                 className="inline-flex items-center justify-center rounded-full border-2 border-white/20 px-8 py-4 text-base font-semibold text-white hover:bg-white/10 transition-colors"
               >
@@ -452,7 +452,7 @@ export default function ClimatizacionIntegralPage() {
             name: "Meser - Climatización Integral",
             description:
               "Climatización integral para hogares en Santiago. Diagnóstico gratuito, precio cerrado, instalación estética.",
-            telephone: "+56982351110",
+            telephone: "+56940817878",
             url: "https://meser.cl",
             areaServed: {
               "@type": "State",

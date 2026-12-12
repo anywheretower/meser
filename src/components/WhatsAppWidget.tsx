@@ -5,7 +5,7 @@ import { trackWhatsAppClick } from "@/lib/gtm";
 export default function WhatsAppWidget() {
   return (
     <a
-      href="https://wa.me/56982351110?text=Hola%2C%20quiero%20consultar%20por%20climatizaci%C3%B3n"
+      href="https://wa.me/56940817878?text=Hola%2C%20quiero%20consultar%20por%20climatizaci%C3%B3n"
       target="_blank"
       rel="noopener noreferrer"
       onClick={() => trackWhatsAppClick("floating_widget")}

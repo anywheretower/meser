@@ -101,7 +101,7 @@ function ConfirmacionContent() {
               </li>
             </ol>
             <a
-              href={`https://wa.me/56982351110?text=${encodeURIComponent(
+              href={`https://wa.me/56940817878?text=${encodeURIComponent(
                 `Hola, acabo de pagar la orden #${order ?? ""} y quiero coordinar la instalación`
               )}`}
               target="_blank"

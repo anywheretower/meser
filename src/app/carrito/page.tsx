@@ -484,7 +484,7 @@ export default function CarritoPage() {
                   Reintentar
                 </button>
                 <a
-                  href="https://wa.me/56982351110?text=Hola%2C%20tengo%20un%20problema%20con%20el%20pago"
+                  href="https://wa.me/56940817878?text=Hola%2C%20tengo%20un%20problema%20con%20el%20pago"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-sm font-semibold text-green-700 underline underline-offset-2 hover:text-green-900"

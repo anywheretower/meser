@@ -21,7 +21,7 @@ export default function StickyCTA() {
       {/* Mobile sticky bar — WhatsApp dominante (69% de conversiones son WhatsApp) */}
       <div className="fixed bottom-0 left-0 right-0 z-50 lg:hidden bg-white border-t border-gray-200 px-3 py-2.5 flex items-center gap-2">
         <a
-          href="https://wa.me/56982351110?text=Hola%2C%20quiero%20cotizar"
+          href="https://wa.me/56940817878?text=Hola%2C%20quiero%20cotizar"
           target="_blank"
           rel="noopener noreferrer"
           onClick={() => trackWhatsAppClick("sticky_cta")}
@@ -33,7 +33,7 @@ export default function StickyCTA() {
           Cotiza por WhatsApp
         </a>
         <a
-          href="tel:+56982351110"
+          href="tel:+56940817878"
           onClick={() => trackPhoneClick("sticky_cta")}
           className="flex-1 flex items-center justify-center gap-1.5 rounded-full border border-gray-200 px-2 py-3.5 text-xs font-semibold text-navy min-h-[48px]"
         >

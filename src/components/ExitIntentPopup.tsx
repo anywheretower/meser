@@ -183,7 +183,7 @@ export default function ExitIntentPopup() {
 
           {/* WhatsApp as primary CTA */}
           <a
-            href="https://wa.me/56982351110?text=Hola%2C%20quiero%20cotizar%20un%20aire%20acondicionado"
+            href="https://wa.me/56940817878?text=Hola%2C%20quiero%20cotizar%20un%20aire%20acondicionado"
             target="_blank"
             rel="noopener noreferrer"
             onClick={() => handleCTA("whatsapp")}

@@ -75,11 +75,11 @@ export default function FormularioGlobal() {
         <p className="mt-6 text-sm text-steel-light/80">
           ¿Prefieres hablar ahora?{" "}
           <WhatsAppLink
-            href="https://wa.me/56982351110"
+            href="https://wa.me/56940817878"
             location="formulario_global"
             className="font-semibold text-cyan hover:text-cyan-dark transition-colors"
           >
-            +569 8235 1110
+            +569 4081 7878
           </WhatsAppLink>
         </p>
 

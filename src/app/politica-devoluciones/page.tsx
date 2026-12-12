@@ -186,7 +186,7 @@ export default function PoliticaDevolucionesPage() {
               <ol className="mt-3 space-y-2 list-decimal list-inside">
                 <li>
                   Contacte a Meser por{" "}
-                  <strong>WhatsApp (+569 8235 1110)</strong> o{" "}
+                  <strong>WhatsApp (+569 4081 7878)</strong> o{" "}
                   <strong>email (contacto@meser.cl)</strong> indicando su
                   nombre, producto adquirido y motivo de la solicitud.
                 </li>
@@ -213,7 +213,7 @@ export default function PoliticaDevolucionesPage() {
               </p>
               <ul className="mt-3 space-y-1">
                 <li>
-                  <strong>WhatsApp:</strong> +569 8235 1110
+                  <strong>WhatsApp:</strong> +569 4081 7878
                 </li>
                 <li>
                   <strong>Email:</strong> contacto@meser.cl

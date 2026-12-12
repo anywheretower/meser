@@ -20,7 +20,7 @@ export default function Error({
           Intentar de nuevo
         </button>
         <a
-          href="https://wa.me/56982351110"
+          href="https://wa.me/56940817878"
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex items-center justify-center rounded-full border border-gray-200 px-6 py-3 text-sm font-semibold text-navy hover:bg-gray-50 transition-colors"

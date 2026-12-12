@@ -108,8 +108,8 @@ export async function POST(request: Request) {
             </div>
             <p style="font-size:14px;color:#64748B;line-height:1.6;margin:16px 0 0;">
               ¿Prefieres hablar ahora? Escríbenos directo por
-              <a href="https://wa.me/56982351110" style="color:#00D4FF;text-decoration:none;font-weight:600;">WhatsApp</a>
-              o llámanos al <a href="tel:+56982351110" style="color:#00D4FF;text-decoration:none;font-weight:600;">+569 8235 1110</a>.
+              <a href="https://wa.me/56940817878" style="color:#00D4FF;text-decoration:none;font-weight:600;">WhatsApp</a>
+              o llámanos al <a href="tel:+56940817878" style="color:#00D4FF;text-decoration:none;font-weight:600;">+569 4081 7878</a>.
             </p>
           </div>
           <div style="background:#f8fafc;padding:16px 30px;border:1px solid #eee;border-top:none;border-radius:0 0 8px 8px;">

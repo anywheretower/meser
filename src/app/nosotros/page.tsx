@@ -228,8 +228,8 @@ export default function NosotrosPage() {
           <div className="mt-8 grid grid-cols-1 sm:grid-cols-3 gap-6 max-w-2xl mx-auto">
             <div className="rounded-xl bg-gray-50 p-6">
               <p className="text-sm font-semibold text-navy">Teléfono</p>
-              <PhoneLink href="tel:+56982351110" location="nosotros" className="mt-1 text-sm text-cyan hover:text-cyan-dark">
-                +569 8235 1110
+              <PhoneLink href="tel:+56940817878" location="nosotros" className="mt-1 text-sm text-cyan hover:text-cyan-dark">
+                +569 4081 7878
               </PhoneLink>
             </div>
             <div className="rounded-xl bg-gray-50 p-6">

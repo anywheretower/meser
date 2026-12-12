@@ -59,7 +59,7 @@ export default function PoliticaPrivacidadPage() {
                   <strong>Email:</strong> contacto@meser.cl
                 </li>
                 <li>
-                  <strong>WhatsApp:</strong> +569 8235 1110
+                  <strong>WhatsApp:</strong> +569 4081 7878
                 </li>
               </ul>
             </div>

@@ -63,7 +63,7 @@ export default function ContactoPage() {
           <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-6">
             {/* WhatsApp */}
             <WhatsAppLink
-              href="https://wa.me/56982351110?text=Hola%2C%20quiero%20consultar%20por%20climatizaci%C3%B3n"
+              href="https://wa.me/56940817878?text=Hola%2C%20quiero%20consultar%20por%20climatizaci%C3%B3n"
               location="contacto"
               className="group rounded-2xl border border-gray-200 p-8 hover:border-green-400 hover:shadow-lg transition-all"
             >
@@ -79,13 +79,13 @@ export default function ContactoPage() {
                 Respuesta inmediata. Escríbenos directo.
               </p>
               <p className="mt-3 text-sm font-medium text-green-600">
-                +569 8235 1110
+                +569 4081 7878
               </p>
             </WhatsAppLink>
 
             {/* Teléfono */}
             <PhoneLink
-              href="tel:+56982351110"
+              href="tel:+56940817878"
               location="contacto"
               className="group rounded-2xl border border-gray-200 p-8 hover:border-cyan hover:shadow-lg transition-all"
             >
@@ -101,7 +101,7 @@ export default function ContactoPage() {
                 Habla directo con el dueño de Meser.
               </p>
               <p className="mt-3 text-sm font-medium text-cyan">
-                +569 8235 1110
+                +569 4081 7878
               </p>
             </PhoneLink>
 

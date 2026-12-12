@@ -53,7 +53,7 @@ export default function CoberturaLayout({
     name: `Meser Climatización — ${comuna}`,
     description: `Instalación de aire acondicionado en ${comuna}. Precio cerrado, instalación estética, garantía total.`,
     url: `https://www.meser.cl/cobertura/${slug}`,
-    telephone: "+56982351110",
+    telephone: "+56940817878",
     email: "contacto@meser.cl",
     address: {
       "@type": "PostalAddress",

@@ -125,7 +125,7 @@ export default function AiresAcondicionadosPage() {
                 Ver equipos y precios &darr;
               </a>
               <WhatsAppLink
-                href="https://wa.me/56982351110?text=Hola%2C%20me%20interesa%20un%20aire%20acondicionado%20con%20instalaci%C3%B3n.%20%C2%BFQu%C3%A9%20opciones%20tienen%3F"
+                href="https://wa.me/56940817878?text=Hola%2C%20me%20interesa%20un%20aire%20acondicionado%20con%20instalaci%C3%B3n.%20%C2%BFQu%C3%A9%20opciones%20tienen%3F"
                 location="aires_hero"
                 className="inline-flex items-center gap-2 rounded-full bg-[#25D366] hover:bg-[#1ebe57] px-6 py-3 text-sm font-semibold text-white transition-colors"
               >
@@ -273,7 +273,7 @@ export default function AiresAcondicionadosPage() {
                       </Link>
                     )}
                     <WhatsAppLink
-                      href={`https://wa.me/56982351110?text=${encodeURIComponent(`Hola, me interesa el ${producto.name}. ¿Podrían darme más información?`)}`}
+                      href={`https://wa.me/56940817878?text=${encodeURIComponent(`Hola, me interesa el ${producto.name}. ¿Podrían darme más información?`)}`}
                       location={`aires_${producto.id}`}
                       className="flex items-center justify-center gap-2 w-full rounded-full bg-[#25D366] hover:bg-[#1ebe57] px-4 py-3 text-sm font-semibold text-white transition-colors min-h-[48px]"
                     >

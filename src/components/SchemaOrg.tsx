@@ -16,7 +16,7 @@ export default function SchemaOrg() {
     logo: "https://www.meser.cl/images/og-image.png",
     description:
       "Climatización integral para hogares en Santiago. Diagnóstico gratuito, precio cerrado, instalación estética.",
-    telephone: "+56982351110",
+    telephone: "+56940817878",
     email: "contacto@meser.cl",
     address: {
       "@type": "PostalAddress",
@@ -51,7 +51,7 @@ export default function SchemaOrg() {
     "@id": "https://www.meser.cl/#localbusiness",
     name: "Meser - Climatización Integral",
     url: "https://www.meser.cl",
-    telephone: "+56982351110",
+    telephone: "+56940817878",
     email: "contacto@meser.cl",
     priceRange: "$$",
     address: {

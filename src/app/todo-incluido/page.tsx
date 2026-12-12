@@ -46,7 +46,7 @@ export default function TodoIncluidoPage() {
             {/* W7: WhatsApp como CTA principal (69% de conversiones) + form como secundario */}
             <div className="mt-6 sm:mt-10 flex flex-col sm:flex-row gap-3">
               <WhatsAppLink
-                href="https://wa.me/56982351110?text=Hola%2C%20me%20interesa%20un%20paquete%20todo%20incluido%20de%20aire%20acondicionado"
+                href="https://wa.me/56940817878?text=Hola%2C%20me%20interesa%20un%20paquete%20todo%20incluido%20de%20aire%20acondicionado"
                 location="todo_incluido_hero"
                 className="inline-flex items-center justify-center gap-2 rounded-full bg-[#25D366] px-8 py-4 text-base font-semibold text-white hover:bg-[#1ebe57] transition-colors shadow-lg shadow-green-500/20"
               >
